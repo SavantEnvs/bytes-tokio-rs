@@ -1,0 +1,6 @@
+project: savantenvs/bytes-tokio-rs
+target: buf_mut_put
+cmds:
+  - cmd: /mayhem/buf_mut_put
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+project: savantenvs/bytes-tokio-rs
+target: bytes_mut_ops
+cmds:
+  - cmd: /mayhem/bytes_mut_ops
+    libfuzzer: true
+    timeout: 5

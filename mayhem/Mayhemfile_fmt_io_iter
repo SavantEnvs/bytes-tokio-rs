@@ -1,0 +1,6 @@
+project: savantenvs/bytes-tokio-rs
+target: fmt_io_iter
+cmds:
+  - cmd: /mayhem/fmt_io_iter
+    libfuzzer: true
+    timeout: 5

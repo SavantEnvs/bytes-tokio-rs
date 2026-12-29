@@ -1,0 +1,6 @@
+project: savantenvs/bytes-tokio-rs
+target: buf_get
+cmds:
+  - cmd: /mayhem/buf_get
+    libfuzzer: true
+    timeout: 5

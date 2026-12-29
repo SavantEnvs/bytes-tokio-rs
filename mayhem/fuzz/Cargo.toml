@@ -1,0 +1,55 @@
+[package]
+name = "bytes-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+arbitrary = { version = "1", features = ["derive"] }
+serde_json = "1"
+bytes = { path = "../..", features = ["serde"] }
+
+[workspace]
+
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "bytes_mut_ops"
+path = "fuzz_targets/bytes_mut_ops.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "bytes_ops"
+path = "fuzz_targets/bytes_ops.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "buf_get"
+path = "fuzz_targets/buf_get.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "buf_mut_put"
+path = "fuzz_targets/buf_mut_put.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "serde_json_bytes"
+path = "fuzz_targets/serde_json_bytes.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "fmt_io_iter"
+path = "fuzz_targets/fmt_io_iter.rs"
+test = false
+doc = false

@@ -1,0 +1,9 @@
+project: savantenvs/bytes-tokio-rs
+target: serde_json_bytes
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/serde_json_bytes/testsuite
+cmds:
+  - cmd: /mayhem/serde_json_bytes
+    libfuzzer: true
+    timeout: 5
